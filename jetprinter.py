@@ -1,3 +1,8 @@
+"""
+I did not create this program, this program was exfiltrated from the
+CTF challenge it came from, credits go to LazyTitan33 (https://app.hackthebox.com/users/512308)
+"""
+
 import os
 import sys
 import socket
